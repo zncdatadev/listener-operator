@@ -12,7 +12,7 @@ spec:
   serviceAccountName: test
   containers:
   - name: kubectl
-    image: quay.io/zncdatadev/tools:1.0.0-kubedoop0.0.0-dev
+    image: (join('', ['quay.io/zncdatadev/tools:1.0.0-kubedoop', ($values.kubedoop_version)]))
     command:
     - sh
     - -c

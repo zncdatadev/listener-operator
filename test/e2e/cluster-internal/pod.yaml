@@ -21,7 +21,7 @@ spec:
   serviceAccountName: test
   initContainers:
   - name: init
-    image: quay.io/zncdatadev/tools:1.0.0-kubedoop0.0.0-dev
+    image: (join('', ['quay.io/zncdatadev/tools:1.0.0-kubedoop', ($values.kubedoop_version)]))
     env:
     - name: POD_NAME
       valueFrom:
