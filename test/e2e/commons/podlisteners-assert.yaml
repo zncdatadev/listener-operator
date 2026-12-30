@@ -36,7 +36,7 @@ spec:
   restartPolicy: Never
   containers:
   - name: podlisteners-assert
-    image: (join('', ['quay.io/zncdatadev/tools:1.0.0-kubedoop', ($values.kubedoop_version)]))
+    image: quay.io/zncdatadev/tools:1.0.0-kubedoop0.0.0-dev
     resources:
       limits:
         cpu: 100m
