@@ -285,7 +285,7 @@ jobs:
         run: |
           ct install \
             --charts deploy/helm/listener-operator \
-            --helm-extra-set-args="--set-string=image.listenerOperator.tag=$VERSION,image.csiDriver.tag=$VERSION" \
+            --helm-extra-set-args="--set-string=image.listenerOperator.tag=$VERSION,image.csiDriver.tag=$VERSION,postInstall.checkDaemonSet.image=quay.io/zncdatadev/tools:1.0.0-kubedoop$VERSION" \
             --config ./.github/configs/ct-install.yaml
           # Save success result to github output
           if [[ $? -eq 0 ]]; then
